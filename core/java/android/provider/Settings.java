@@ -15725,6 +15725,18 @@ public final class Settings {
         public static final String SMART_PIXEL_FILTER_PERCENT = "smart_pixel_filter_percent";
 
         /**
+         * Whether to show the File Dock edge handle
+         * @hide
+         */
+        public static final String FILE_DOCK_ENABLED = "file_dock_enabled";
+
+        /**
+         * Which screen edge the File Dock sits on (0 = right, 1 = left)
+         * @hide
+         */
+        public static final String FILE_DOCK_SIDE = "file_dock_side";
+
+        /**
          * Whether to use PixelProps spoof for google apps
          * @hide
          */
